@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896837734101",
+    "project_id": "urk22cs1024flutterex7",
+    "storage_bucket": "urk22cs1024flutterex7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896837734101:android:fd532def5e398a305d1c5c",
+        "android_client_info": {
+          "package_name": "com.kits.urk22cs1024flutterex7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzuDCm3P8GP7qBAcke1dakUNKytSaLwLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
